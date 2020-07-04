@@ -11,7 +11,7 @@ As we do not provide our signing keys to public your build will be different fro
 # Pitfalls
 - On Linux you may encounter weird errors building from source due to missing distutils, try:
     - <code>sudo apt-get install python3-distutils</code>
-- We do not provide our signing keys nor our chaquopy license keys to public. This impacts  
-    - your release builds will not work
-    - your debug builds will work if you choose the product flavor "public" (see toolbar build variants) or you may provide own signing configuration
-    - Chaquopy will show a toast indicating this issue on startup
+- We do not provide our signing keys nor our chaquopy license key to public. This impacts  
+    - your release builds will not work out of the box
+    - your debug builds will work if you choose the product flavor "public" (see toolbar build variants) 
+    - Chaquopy will show a toast on startup
